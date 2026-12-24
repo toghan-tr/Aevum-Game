@@ -40,7 +40,7 @@ When you switch to the Console tab, you will see an empty area and a text input 
 
 ### Step 4 — Enable Pasting Permission
 
-Chrome and some browsers warn you and block pasting on the first attempt for security reasons. In this case, type the following command into the Console area **using your keyboard** (character by character, not copy-paste): allow pasting
+Chrome and some browsers warn you and block pasting on the first attempt for security reasons. In this case, type the following command into the Console area **using your keyboard** (character by character, not copy-paste): `allow pasting`
 
 After typing, press **Enter**. The console is now ready for pasting. You only need to do this **once**; it will not ask again in future sessions.
 

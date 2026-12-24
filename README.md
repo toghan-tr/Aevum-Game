@@ -84,14 +84,6 @@ A: You can select Turkish, English, Russian, or Arabic from the **Settings** tab
 
 ---
 
-## License
-
-This project is licensed under the **MIT License**. See the [`LICENSE`](LICENSE) file for details.
-
-Under the MIT License, you are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software. The only requirement is that you preserve the copyright notice and license text.
-
----
-
 ## License / Lisans / Лицензия / الترخيص
 
 ### English

@@ -1367,5 +1367,5 @@
   buildShell();
   dragLauncher();
   render();
-  console.log("Aevum Cheat paneli hazır (v15 - tam yenileme & modern giriş).");
+  console.log("Aevum Cheat");
 })();
